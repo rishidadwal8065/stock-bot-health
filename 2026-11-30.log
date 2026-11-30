@@ -1,2 +1,6 @@
 [orderflow] 2026-11-29T21:04:21   Ready in #ms
 [orderflow] 2026-11-29T21:36:42   Ready in #ms
+[orderflow] 2026-11-30T03:30:42 <broker> auto-login successful
+[orderflow] 2026-11-30T03:44:25 <broker> auto-login successful
+[orderflow] 2026-11-30T03:46:43 [bot] <notifier> failed: fetch failed
+[orderflow] 2026-11-30T04:00:43 [bot-#]  bot-# LONG  <sym> @ #,<http-server-error>.# (#min, ##)
