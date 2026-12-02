@@ -5,3 +5,5 @@
 [orderflow] 2026-12-02T02:33:47 [bot-#] timer started
 [orderflow] 2026-12-02T02:33:47 [bot-#] timer started
 [orderflow] 2026-12-02T03:00:07 <broker> auto-login successful
+[orderflow] 2026-12-02T03:44:28 <broker> auto-login successful
+[orderflow] 2026-12-02T04:00:48 [bot-#]  bot-# SHORT  <sym> @ #,<http-server-error>.# (#min, ##)
