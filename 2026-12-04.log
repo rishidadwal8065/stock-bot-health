@@ -2,3 +2,7 @@
 [orderflow] 2026-12-03T18:30:52 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
 [orderflow] 2026-12-03T18:45:52 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
 [orderflow] 2026-12-03T19:00:52 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
+[orderflow] 2026-12-03T19:15:52 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
+[orderflow] 2026-12-03T19:30:52 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
+[orderflow] 2026-12-03T19:45:53 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
+[orderflow] 2026-12-03T20:00:53 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
