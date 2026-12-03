@@ -4,3 +4,6 @@
 [orderflow] 2026-12-03T03:00:15 <broker> auto-login successful
 [orderflow] 2026-12-03T03:44:15 <broker> auto-login successful
 [orderflow] 2026-12-03T03:46:13 [bot] <notifier> failed: fetch failed
+[orderflow] 2026-12-03T10:07:21   Ready in #ms
+[orderflow] 2026-12-03T10:07:21 [bot-#] timer started
+[orderflow] 2026-12-03T10:07:21 [bot-#] timer started
