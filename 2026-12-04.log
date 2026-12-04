@@ -21,3 +21,4 @@
 [orderflow] 2026-12-03T23:15:53 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
 [orderflow] 2026-12-03T23:30:53 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
 [orderflow] 2026-12-03T23:45:53 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
+[orderflow] 2026-12-04T03:00:07 <broker> auto-login successful
