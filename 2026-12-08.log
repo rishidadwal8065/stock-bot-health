@@ -1,3 +1,4 @@
 [orderflow] 2026-12-08T03:00:05 <broker> auto-login successful
 [orderflow] 2026-12-08T03:44:07 <broker> auto-login successful
 [orderflow] 2026-12-08T03:46:32 [bot] <notifier> failed: fetch failed
+[orderflow] 2026-12-08T10:11:22 ADANIPOWER -#% on #x volume  short <sym> at the open, hold # sessions
