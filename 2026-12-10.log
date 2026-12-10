@@ -2,3 +2,4 @@
 [orderflow] 2026-12-10T03:44:22 <broker> auto-login successful
 [orderflow] 2026-12-10T03:46:40 [bot] <notifier> failed: fetch failed
 [orderflow] 2026-12-10T04:30:40 [bot-#]  bot-# SHORT  <sym> @ #,<http-server-error> (#min, ##)
+[orderflow] 2026-12-10T10:11:27 SAIL -#% on #x volume  short <sym> at the open, hold # sessions
