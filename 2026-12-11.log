@@ -405,3 +405,7 @@
 [orderflow] 2026-12-11T15:30:12 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
 [orderflow] 2026-12-11T15:45:12 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
 [orderflow] 2026-12-11T16:00:12 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
+[orderflow] 2026-12-11T16:15:12 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
+[orderflow] 2026-12-11T16:30:12 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
+[orderflow] 2026-12-11T16:45:12 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
+[orderflow] 2026-12-11T17:00:12 [bot] sync error: <sym>:#:#.<sym> ingest HTTP <http-rate-limited>
