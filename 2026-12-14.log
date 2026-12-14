@@ -34,3 +34,4 @@
 [orderflow] 2026-12-14T08:02:41   '<v>'
 [orderflow] 2026-12-14T08:06:44 Candle refresh: # errors [ '<v>' ]
 [orderflow] 2026-12-14T08:12:30 Candle refresh: # errors [ '<v>', '<v>' ]
+[orderflow] 2026-12-14T10:11:54 GMRAIRPORT -#% on #x volume  short <sym> at the open, hold # sessions
