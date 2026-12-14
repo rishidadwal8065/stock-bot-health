@@ -13,3 +13,22 @@
 [orderflow] 2026-12-14T04:22:44   '<v>'
 [orderflow] 2026-12-14T04:27:17 Candle refresh: # errors [ '<v>' ]
 [orderflow] 2026-12-14T04:32:27 Candle refresh: # errors [ '<v>' ]
+[orderflow] 2026-12-14T07:17:16 Candle refresh: # errors [
+[orderflow] 2026-12-14T07:17:16   '<v>',
+[orderflow] 2026-12-14T07:17:16   '<v>'
+[orderflow] 2026-12-14T07:22:37 Candle refresh: # errors [
+[orderflow] 2026-12-14T07:22:37   '<v>',
+[orderflow] 2026-12-14T07:22:37   '<v>',
+[orderflow] 2026-12-14T07:22:37   '<v>'
+[orderflow] 2026-12-14T07:26:40 Candle refresh: # errors [ '<v>' ]
+[orderflow] 2026-12-14T07:37:31 Candle refresh: # errors [
+[orderflow] 2026-12-14T07:37:31   '<v>',
+[orderflow] 2026-12-14T07:37:31   '<v>',
+[orderflow] 2026-12-14T07:37:31   '<v>'
+[orderflow] 2026-12-14T07:42:39 Candle refresh: # errors [
+[orderflow] 2026-12-14T07:42:39   '<v>',
+[orderflow] 2026-12-14T07:42:39   '<v>',
+[orderflow] 2026-12-14T07:42:39   '<v>'
+[orderflow] 2026-12-14T08:02:41 Candle refresh: # errors [
+[orderflow] 2026-12-14T08:02:41   '<v>',
+[orderflow] 2026-12-14T08:02:41   '<v>'
