@@ -1,1 +1,9 @@
 [orderflow] 2026-12-14T03:00:12 <broker> auto-login successful
+[orderflow] 2026-12-14T03:46:48 [bot] <notifier> failed: fetch failed
+[orderflow] 2026-12-14T03:52:48 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
+[orderflow] 2026-12-14T03:52:55 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
+[orderflow] 2026-12-14T03:53:08 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
+[orderflow] 2026-12-14T03:53:34 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
+[orderflow] 2026-12-14T03:53:41 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
+[orderflow] 2026-12-14T03:53:48 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
+[orderflow] 2026-12-14T03:54:22 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
