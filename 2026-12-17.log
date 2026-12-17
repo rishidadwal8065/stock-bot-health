@@ -15,3 +15,18 @@
 [orderflow] 2026-12-17T03:54:58 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
 [orderflow] 2026-12-17T03:55:13 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
 [orderflow] 2026-12-17T03:55:22 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
+[orderflow] 2026-12-17T04:22:37 Candle refresh: # errors [
+[orderflow] 2026-12-17T04:22:37   '<v>',
+[orderflow] 2026-12-17T04:22:37   '<v>'
+[orderflow] 2026-12-17T04:26:50 Candle refresh: # errors [ '<v>' ]
+[orderflow] 2026-12-17T04:33:24 Candle refresh: # errors [
+[orderflow] 2026-12-17T04:33:24   '<v>',
+[orderflow] 2026-12-17T04:33:24   '<v>',
+[orderflow] 2026-12-17T04:33:24   '<v>'
+[orderflow] 2026-12-17T04:43:10 Candle refresh: # errors [
+[orderflow] 2026-12-17T04:43:10   '<v>',
+[orderflow] 2026-12-17T04:43:10   '<v>'
+[orderflow] 2026-12-17T04:57:06 Candle refresh: # errors [ '<v>' ]
+[orderflow] 2026-12-17T05:02:57 Candle refresh: # errors [
+[orderflow] 2026-12-17T05:02:57   '<v>',
+[orderflow] 2026-12-17T05:02:57   '<v>'
