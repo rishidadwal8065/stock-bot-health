@@ -30,3 +30,4 @@
 [orderflow] 2026-12-17T05:02:57 Candle refresh: # errors [
 [orderflow] 2026-12-17T05:02:57   '<v>',
 [orderflow] 2026-12-17T05:02:57   '<v>'
+[orderflow] 2026-12-17T06:30:56 [bot-#]  bot-# LONG  <sym> @ #,<http-server-error>.# (#min, ##)
