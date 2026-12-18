@@ -35,3 +35,5 @@
 [orderflow] 2026-12-18T08:02:16   '<v>'
 [orderflow] 2026-12-18T08:17:28 Candle refresh: # errors [ '<v>' ]
 [orderflow] 2026-12-18T08:22:27 Candle refresh: # errors [ '<v>', '<v>' ]
+[orderflow] 2026-12-18T10:12:21 PREMIERENE -#% on #x volume  short <sym> at the open, hold # sessions
+[orderflow] 2026-12-18T10:12:21 WAAREEENER -#% on #x volume  short <sym> at the open, hold # sessions
