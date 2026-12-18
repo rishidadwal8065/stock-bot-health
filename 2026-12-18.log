@@ -33,3 +33,5 @@
 [orderflow] 2026-12-18T08:02:16   '<v>',
 [orderflow] 2026-12-18T08:02:16   '<v>',
 [orderflow] 2026-12-18T08:02:16   '<v>'
+[orderflow] 2026-12-18T08:17:28 Candle refresh: # errors [ '<v>' ]
+[orderflow] 2026-12-18T08:22:27 Candle refresh: # errors [ '<v>', '<v>' ]
