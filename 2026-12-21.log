@@ -18,3 +18,28 @@
 [orderflow] 2026-12-21T04:59:00   '<v>',
 [orderflow] 2026-12-21T04:59:00   '<v>',
 [orderflow] 2026-12-21T04:59:00   '<v>'
+[orderflow] 2026-12-21T05:09:23 Candle refresh: # errors [
+[orderflow] 2026-12-21T05:09:23   '<v>',
+[orderflow] 2026-12-21T05:09:23   '<v>',
+[orderflow] 2026-12-21T05:09:23   '<v>'
+[orderflow] 2026-12-21T05:17:01 [bot-#]  bot-# SHORT  <sym> @ #,<http-server-error>.# (#min, ##)
+[orderflow] 2026-12-21T05:23:29 Candle refresh: # errors [
+[orderflow] 2026-12-21T05:23:29   '<v>',
+[orderflow] 2026-12-21T05:23:29   '<v>',
+[orderflow] 2026-12-21T05:23:29   '<v>'
+[orderflow] 2026-12-21T05:30:24 [bot] sync error: <sym>:#:#.<sym> The operation was aborted due to timeout
+[orderflow] 2026-12-21T05:35:47 Candle refresh: # errors [
+[orderflow] 2026-12-21T05:35:47   '<v>',
+[orderflow] 2026-12-21T05:35:47   '<v>',
+[orderflow] 2026-12-21T05:35:47   '<v>'
+[orderflow] 2026-12-21T05:37:24 [bot] sync error: <sym>:#:#.<sym> The operation was aborted due to timeout
+[orderflow] 2026-12-21T05:39:24 [bot] sync error: <sym>:#:#.<sym> The operation was aborted due to timeout
+[orderflow] 2026-12-21T05:40:26 [bot] sync error: <sym>:#:#.<sym> The operation was aborted due to timeout
+[orderflow] 2026-12-21T05:49:18 Candle refresh: # errors [
+[orderflow] 2026-12-21T05:49:18   '<v>',
+[orderflow] 2026-12-21T05:49:18   '<v>',
+[orderflow] 2026-12-21T05:49:18   '<v>'
+[orderflow] 2026-12-21T05:58:04 Candle refresh: # errors [
+[orderflow] 2026-12-21T05:58:04   '<v>',
+[orderflow] 2026-12-21T05:58:04   '<v>',
+[orderflow] 2026-12-21T05:58:04   '<v>'
