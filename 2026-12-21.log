@@ -126,3 +126,4 @@
 [orderflow] 2026-12-21T15:36:52   Ready in #ms
 [orderflow] 2026-12-21T15:36:53 [bot-#] timer started
 [orderflow] 2026-12-21T15:36:53 [bot-#] timer started
+[py-stock-feed] <sym>:#:#.<sym> <broker> own login successful
