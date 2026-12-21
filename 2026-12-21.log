@@ -106,3 +106,16 @@
 [orderflow] 2026-12-21T08:58:37   Ready in #ms
 [orderflow] 2026-12-21T08:58:37 [bot-#] timer started
 [orderflow] 2026-12-21T08:58:37 [bot-#] timer started
+[orderflow] 2026-12-21T09:08:08 Candle refresh: # errors [
+[orderflow] 2026-12-21T09:08:08   '<v>',
+[orderflow] 2026-12-21T09:08:08   '<v>'
+[orderflow] 2026-12-21T09:12:15 Candle refresh: # errors [ '<v>' ]
+[orderflow] 2026-12-21T09:17:46 Candle refresh: # errors [ '<v>' ]
+[orderflow] 2026-12-21T09:22:34 Candle refresh: # errors [
+[orderflow] 2026-12-21T09:22:34   '<v>',
+[orderflow] 2026-12-21T09:22:34   '<v>'
+[orderflow] 2026-12-21T09:42:06 Candle refresh: # errors [
+[orderflow] 2026-12-21T09:42:06   '<v>',
+[orderflow] 2026-12-21T09:42:06   '<v>'
+[orderflow] 2026-12-21T09:53:48 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
+[orderflow] 2026-12-21T09:57:00 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
