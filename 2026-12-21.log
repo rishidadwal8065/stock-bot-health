@@ -120,3 +120,6 @@
 [orderflow] 2026-12-21T09:53:48 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
 [orderflow] 2026-12-21T09:57:00 bot-#: candles failed for <sym>: <http-rate-limited> Too Many Requests
 [orderflow] 2026-12-21T10:11:31 ADANIENT -#% on #x volume  short <sym> at the open, hold # sessions
+[orderflow] 2026-12-21T11:35:46   Ready in #ms
+[orderflow] 2026-12-21T11:35:46 [bot-#] timer started
+[orderflow] 2026-12-21T11:35:46 [bot-#] timer started
