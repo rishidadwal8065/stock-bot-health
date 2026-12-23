@@ -1,1 +1,5 @@
 [py-options] <sym>:#:#.<sym> <broker> own login successful
+[py-options] <sym>:#:#.<sym>  <broker> API Error
+[py-options] <sym>:#:#.<sym>  Status  : <http-rate-limited> (Too Many Requests)
+[py-options] <sym>:#:#.<sym>  Message : too many requests
+[strangle] 2026-12-23T03:29:15 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'}
