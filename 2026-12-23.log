@@ -10,3 +10,16 @@
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] token # #:# differs in open: built {'<v>': <http-unauthorized>.#} rest {'<v>': <http-unauthorized>.#}
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] token <http-server-error> #:# differs in open: built {'<v>': #} rest {'<v>': #}
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] token <http-server-error> #:# differs in open,close,volume: built {'<v>': #, '<v>': #, '<v>': #} rest {'<v>': #, '<v>': #, '<v>': #}
+[strangle] 2026-12-23T10:26:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:27:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:28:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:29:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:30:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:31:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:32:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:33:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:34:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:35:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:36:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:37:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[strangle] 2026-12-23T10:38:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
