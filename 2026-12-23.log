@@ -4,3 +4,9 @@
 [py-options] <sym>:#:#.<sym>  Message : too many requests
 [strangle] 2026-12-23T03:29:15 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'}
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] token <http-server-error> #:# differs in open,low: built {'<v>': #, '<v>': #} rest {'<v>': #, '<v>': #}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] token # #:# differs in open: built {'<v>': <http-server-error>.#} rest {'<v>': <http-server-error>.#}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] token # #:# differs in open: built {'<v>': <http-server-error>.#} rest {'<v>': <http-server-error>.#}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] token # #:# differs in open: built {'<v>': <http-server-error>.#} rest {'<v>': <http-server-error>.#}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] token # #:# differs in open: built {'<v>': <http-unauthorized>.#} rest {'<v>': <http-unauthorized>.#}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] token <http-server-error> #:# differs in open: built {'<v>': #} rest {'<v>': #}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] token <http-server-error> #:# differs in open,close,volume: built {'<v>': #, '<v>': #, '<v>': #} rest {'<v>': #, '<v>': #, '<v>': #}
