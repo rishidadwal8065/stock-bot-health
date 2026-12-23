@@ -23,3 +23,4 @@
 [strangle] 2026-12-23T10:36:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
 [strangle] 2026-12-23T10:37:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
 [strangle] 2026-12-23T10:38:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{path}: {js.get('<v>')} {js.get('<v>')}\'<v>'}
+[py-options] <sym>:#:#.<sym> [bot] CRUDEOILM read <http-server-error> wait # decide # send # ms
