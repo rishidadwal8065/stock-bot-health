@@ -1,1 +1,6 @@
 [py-stock-feed] <sym>:#:#.<sym> <broker> own login successful
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] token # #:# differs in open: built {'<v>': <http-unauthorized>.#} rest {'<v>': <http-unauthorized>.#}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] token # #:# differs in open,volume: built {'<v>': <http-server-error>.#, '<v>': #} rest {'<v>': <http-server-error>.#, '<v>': #}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] token <http-server-error> #:# differs in open: built {'<v>': #} rest {'<v>': #}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] token # #:# differs in open,low: built {'<v>': <http-server-error>.#, '<v>': <http-server-error>.#} rest {'<v>': <http-server-error>.#, '<v>': <http-server-error>.#}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] token # #:# differs in open: built {'<v>': <http-unauthorized>.#} rest {'<v>': #}
