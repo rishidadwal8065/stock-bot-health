@@ -8,3 +8,4 @@
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token # #:# differs in low: built {'<v>': <http-unauthorized>.#} rest {'<v>': <http-unauthorized>.#}
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token # #:# differs in high: built {'<v>': <http-server-error>.#} rest {'<v>': <http-server-error>.#}
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token # #:# differs in close: built {'<v>': <http-server-error>.#} rest {'<v>': <http-server-error>.#}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token <http-server-error> #:# differs in low: built {'<v>': #} rest {'<v>': #}
