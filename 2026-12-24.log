@@ -11,3 +11,4 @@
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token <http-server-error> #:# differs in low: built {'<v>': #} rest {'<v>': #}
 [py-options] <sym>:#:#.<sym> [bot] CRUDEOILM read <http-server-error> wait # decide # send # ms
 [py-options] <sym>:#:#.<sym> [bot] CRUDEOILM read <http-server-error> wait # decide # send # ms
+[py-options] <sym>:#:#.<sym> [bot] CRUDEOILM read <http-server-error> wait # decide # send # ms
