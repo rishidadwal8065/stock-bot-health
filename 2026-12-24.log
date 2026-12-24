@@ -4,3 +4,4 @@
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] token <http-server-error> #:# differs in open: built {'<v>': #} rest {'<v>': #}
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] token # #:# differs in open,low: built {'<v>': <http-server-error>.#, '<v>': <http-server-error>.#} rest {'<v>': <http-server-error>.#, '<v>': <http-server-error>.#}
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] token # #:# differs in open: built {'<v>': <http-unauthorized>.#} rest {'<v>': #}
+[strangle] 2026-12-24T05:52:00 #-#-# #:#:# UTC {'<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>', '<v>': '<v>'<file>\'<v>'{method} {path}: {type(e).__name__}\'<v>'}
