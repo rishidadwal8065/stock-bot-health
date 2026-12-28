@@ -10,3 +10,4 @@
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token <http-server-error> #:# differs in high: built {'<v>': #} rest {'<v>': #}
 [py-options] <sym>:#:#.<sym> <broker> own login successful
 [py-options] <sym>:#:#.<sym> <broker> own login successful
+[py-options] <sym>:#:#.<sym> [bot] CRUDEOILM read <http-not-found> wait # decide # send # ms
