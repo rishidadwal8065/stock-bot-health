@@ -1,0 +1,2 @@
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token # #:# differs in low: built {'<v>': <http-server-error>.#} rest {'<v>': <http-server-error>.#}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token # #:# differs in high: built {'<v>': <http-server-error>.#} rest {'<v>': <http-server-error>.#}
