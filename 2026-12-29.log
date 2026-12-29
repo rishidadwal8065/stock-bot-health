@@ -1,1 +1,6 @@
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token <http-server-error> #:# differs in low: built {'<v>': #} rest {'<v>': #}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token <http-server-error> #:# differs in high: built {'<v>': #} rest {'<v>': #}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token # #:# differs in high: built {'<v>': <http-server-error>.#} rest {'<v>': <http-server-error>.#}
+[py-options] <sym>:#:#.<sym>  <broker> API Error
+[py-options] <sym>:#:#.<sym>  Status  : <http-rate-limited> (Too Many Requests)
+[py-options] <sym>:#:#.<sym>  Message : too many requests
