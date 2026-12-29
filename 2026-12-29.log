@@ -5,3 +5,4 @@
 [py-options] <sym>:#:#.<sym>  Status  : <http-rate-limited> (Too Many Requests)
 [py-options] <sym>:#:#.<sym>  Message : too many requests
 [py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token <http-server-error> #:# differs in high: built {'<v>': #} rest {'<v>': #}
+[py-stock-feed] <sym>:#:#.<sym> [bars-compare] tick: token <http-server-error> #:# differs in close: built {'<v>': #} rest {'<v>': #}
