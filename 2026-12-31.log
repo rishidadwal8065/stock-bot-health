@@ -3,3 +3,4 @@
 [py-options] <sym>:#:#.<sym>  <broker> API Error
 [py-options] <sym>:#:#.<sym>  Status  : <http-rate-limited> (Too Many Requests)
 [py-options] <sym>:#:#.<sym>  Message : too many requests
+[py-server] <sym>:#:#.<sym> [chain-feed] crude: <broker>Mcx failed (HTTP <http-rate-limited>), trying FyersMcx
