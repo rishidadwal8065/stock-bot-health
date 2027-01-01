@@ -1,2 +1,4 @@
 [py-server] <sym>:#:#.<sym> [bot] <http-unauthorized> in request: using the newer saved token
 [py-stock-feed] <sym>:#:#.<sym> [bot] <http-unauthorized> in request: using the newer saved token
+[py-server] <sym>:#:#.<sym> [py-server] command poll failed: TimeoutError('<v>')
+[py-server] <sym>:#:#.<sym> [bot] sync error: <sym>:#:#+#:# The read operation timed out
